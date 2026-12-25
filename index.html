@@ -3,19 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <title>HuskyNZ Legal Centre</title>
-  <link rel="stylesheet" href="styles.css">
   <link rel="apple-touch-icon" sizes="180x180" href="https://serv.husky.nz/logo/default.png">
   <link rel="icon" type="image/png" sizes="32x32" href="https://serv.husky.nz/logo/default.png">
-  <script>
-    function loadContent(file) {
-      fetch(file)
-        .then(response => response.text())
-        .then(data => {
-          document.getElementById("content").innerHTML = data;
-        })
-        .catch(error => console.log("Error loading content:", error));
-    }
-  </script>
 </head>
 <body>
   <header>
@@ -28,8 +17,8 @@
   <div class="container">
     <nav class="sidebar">
       <ul>
-        <li><a href="#" onclick="loadContent('toc.html')">Terms of Service</a></li>
-        <li><a href="#" onclick="loadContent('Privacy-Policy.html')">Privacy Policy</a></li>
+        <li><a href="/toc.html">Terms of Service</a></li>
+        <li><a href="/Privacy-Policy.html">Terms of Service</a></li>
       </ul>
       <div class="contact-info">
         <p>Contact Info</p>
@@ -39,9 +28,7 @@
   
     <main>
       <section id="content">
-        <!-- Default content or instructions for loading content -->
-        <p>Select a document from the sidebar to view its contents.</p>
-      </section>
+        <!-- Default content or instructions for loading content --></section>
     </main>
   </div>
   
